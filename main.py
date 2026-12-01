@@ -1,4 +1,3 @@
-
 from tabulation import Tabulation
 from printer import Printer
 
